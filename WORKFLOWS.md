@@ -4,6 +4,10 @@ This document describes the workflows in `.github/workflows/`. Jobs run on
 GitHub-hosted `ubuntu-latest` runners with PHP 8.5 (`shivammathur/setup-php`)
 and a MongoDB 8 service where integration tests need a real database.
 
+Actions are pinned to full commit SHAs of official releases, with release tags
+recorded beside the pins. Run `actionlint` and verify PR checks when updating
+these pins.
+
 ## Workflows
 
 | Workflow | File | Trigger | Role |

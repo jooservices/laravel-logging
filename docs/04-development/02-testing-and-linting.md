@@ -27,6 +27,10 @@ The format sanity check is wired into `composer run lint:all`:
 composer run format:sanity
 ```
 
+When changing `.github/workflows/`, pin Actions to full release commit SHAs,
+note the release tag next to each pin, run `actionlint`, and confirm the PR
+workflow checks pass.
+
 MongoDB persistence tests require a running MongoDB server:
 
 ```bash

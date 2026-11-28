@@ -54,3 +54,4 @@ and the general quality gate.
 - CI required checks and the 90% coverage floor are documented in [`WORKFLOWS.md`](WORKFLOWS.md).
 - CaptainHook is required (`composer run post-install-cmd`); never `--no-verify`.
 - When code, config, tooling, workflow, or architecture changes, update `docs/`, `AGENTS.md`, and `.github/skills` in the same change.
+- For GitHub Actions updates, pin the latest official release to its full commit SHA, record the release tag, run `actionlint`, and verify the PR checks.
