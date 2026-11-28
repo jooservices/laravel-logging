@@ -439,7 +439,7 @@ final class ActivityLogDoctorCommand extends Command
     {
         $command = Artisan::all()['activity-log:indexes'] ?? null;
 
-        if (! $command) {
+        if ($command === null) {
             return $this->failedResult('indexes', 'activity-log:indexes command is not registered.');
         }
 
