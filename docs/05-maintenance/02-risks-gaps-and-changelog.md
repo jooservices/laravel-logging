@@ -15,7 +15,7 @@
   every write path (including `recordMany` and queued `dispatch()`). Adapter
   `toData()` stays raw.
 - `ActivityLogRepository` is internal and not a supported public extension point in v1.
-- Requires `jooservices/dto` ^3 and `jooservices/laravel-repository` ^4; Laravel
+- Supports `jooservices/dto` ^3 or ^4 and requires `jooservices/laravel-repository` ^4; DTO v4 needs PHP `mbstring`; Laravel
   `^12|^13` is supported.
 - CI enforces ≥90% line coverage via `scripts/check-coverage.php` on the Laravel
   12 clover report (`composer run ci` / Coverage upload).
