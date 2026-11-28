@@ -24,6 +24,7 @@ description: "Use when starting implementation, preparing commits, updating work
 - Update tests with behavior changes.
 - Update docs when code, config, tooling, commands, workflows, or user-facing behavior changes.
 - Update `AGENTS.md` and `.github/skills` when contributor workflow or package rules change.
+- For Actions release updates, pin the full release commit SHA, note its tag, run `actionlint`, and verify PR checks.
 
 ## Before commit
 
