@@ -18,6 +18,7 @@ description: "Use when preparing, validating, tagging, or publishing jooservices
 
 - Patch: compatible bug fixes, documentation corrections, CI maintenance, dependency patch updates.
 - Minor: backward-compatible logging features, adapter additions, optional MongoDB/query improvements.
+- Minor: widening a tested DTO dependency range while preserving the previously supported major and public behavior.
 - Major: breaking public API changes, persistence format changes without compatibility, dropped PHP/Laravel/MongoDB support.
 
 Do not widen Composer constraints or drop supported PHP, Laravel, MongoDB, DTO, or repository package versions without explicit approval.
