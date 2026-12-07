@@ -30,7 +30,7 @@
     },
     "require": {
         "php": "^8.5",
-        "jooservices/dto": "^3.0",
+        "jooservices/dto": "^3.0 || ^4.0",
         "jooservices/laravel-repository": "^4.0",
         "laravel/framework": "^12.0|^13.0",
         "mongodb/laravel-mongodb": "^5.7"
