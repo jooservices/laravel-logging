@@ -5,7 +5,7 @@ for identity, GitHub account, branch model, commit/PR language, runtime policy,
 and the general quality gate.
 
 - PHP `^8.5`, Laravel package: `laravel/framework` `^12|^13`, MongoDB via `mongodb/laravel-mongodb` `^5.7`
-- Runtime deps: `jooservices/dto` `^3`, `jooservices/laravel-repository` `^4`
+- Runtime deps: `jooservices/dto` `^3 || ^4`, `jooservices/laravel-repository` `^4`; DTO v4 requires `mbstring`, enabled in Docker and release CI
 - Namespace **must** be `JOOservices\LaravelLogging\` (uppercase `OO`)
 - Store structured activity/audit/security/domain/system records only. No dashboards, analytics product, or observability platform replacement
 - Use `jooservices/dto` as the standard for tooling, docs, and AI guidance; use `jooservices/laravel-repository` as the source of truth for repository construction and persistence

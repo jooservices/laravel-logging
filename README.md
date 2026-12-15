@@ -16,6 +16,9 @@ domain, and system logs in MongoDB for Laravel applications.
 > `jooservices/laravel-repository` ^4. See [UPGRADE.md](UPGRADE.md) and the
 > [changelog](CHANGELOG.md).
 
+From v4.1.0, releases also accept DTO ^4. Applications selecting DTO v4 must enable
+the PHP `mbstring` extension.
+
 ## Features
 
 - Structured records through activity, audit, security, domain, and system adapters.
@@ -27,7 +30,7 @@ domain, and system logs in MongoDB for Laravel applications.
 - PHP ^8.5
 - Laravel 12 or 13
 - `mongodb/laravel-mongodb` ^5.7 and a configured MongoDB connection
-- `jooservices/dto` ^3 and `jooservices/laravel-repository` ^4
+- `jooservices/dto` ^3 or ^4 (`mbstring` required with DTO v4), and `jooservices/laravel-repository` ^4
 
 ## Installation
 

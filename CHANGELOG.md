@@ -4,6 +4,10 @@ All notable changes to `jooservices/laravel-logging` will be documented in this 
 
 ## [Unreleased]
 
+### Changed
+
+- Support `jooservices/dto` v4 alongside v3 without changing logging APIs. DTO v4 requires PHP `mbstring`; the Docker image and release job now enable it explicitly.
+
 ## [v4.0.0] - 2026-09-06
 
 ### Added
