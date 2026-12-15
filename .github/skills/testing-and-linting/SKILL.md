@@ -12,6 +12,7 @@ description: "Use when adding tests, fixing quality failures, or changing compos
 - `PHPCS` checks structural style around Pint.
 - `PHPStan` checks static correctness.
 - `PHPMD` checks maintainability.
+- PHPMD 3 runs through `composer lint:phpmd` with the `analyze` command and `phpmd.xml`.
 - `PHPUnit` covers unit and MongoDB integration behavior.
 - `CaptainHook` runs local Git hooks and must not be bypassed.
 

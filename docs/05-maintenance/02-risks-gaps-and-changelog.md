@@ -35,6 +35,9 @@
 
 ### Unreleased
 
+- Updated development tooling to PHPMD 3, Larastan 3.16, PHPStan 2.4, and
+  Testbench 11.4; refreshed MongoDB Laravel and Laravel Repository dependencies
+  within their existing major-version constraints, and pinned CodeQL 4.39.7.
 - Hardened model-audit defaults and store-level sanitization/limiting.
 - Mongo `$group` aggregations; prune `deleteMany` by uuid; `{type, occurred_at}` index.
 - Fixed TTL vs ascending `occurred_at` index conflict; request-scoped IDs;
