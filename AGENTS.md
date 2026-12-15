@@ -49,6 +49,7 @@ and the general quality gate.
 
 - Pint uses the `per` preset (PER-CS 3.0) as the master formatter. Tune PHPCS/php-cs-fixer around Pint, not the reverse.
 - PHPStan runs at level `max` with Larastan and strict-rules (`phpstan.neon.dist` + baseline for legacy findings).
+- PHPMD 3 uses the `analyze` command through `composer lint:phpmd`; keep its CLI syntax current when upgrading.
 - `composer format:sanity` checks for suspiciously collapsed source, config, docs, workflow, and AI guidance files.
 - `composer check` is the local normal gate (lint plus unit and integration suites); `composer ci` is the coverage gate.
 - CI required checks and the 90% coverage floor are documented in [`WORKFLOWS.md`](WORKFLOWS.md).

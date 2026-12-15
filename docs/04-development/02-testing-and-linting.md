@@ -1,6 +1,8 @@
 # Testing And Linting
 
 Pint is the primary formatter. Tune PHPCS and PHP-CS-Fixer around Pint output.
+PHPMD 3 runs through `composer run lint:phpmd`, which uses the `analyze`
+subcommand with `phpmd.xml` and reports no positional-argument deprecation.
 
 `composer run check` is the local normal gate: `lint:all` plus the unit and
 integration suites. `composer run ci` is the coverage gate: `lint:all` plus
