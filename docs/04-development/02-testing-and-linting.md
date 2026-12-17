@@ -1,6 +1,8 @@
 # Testing And Linting
 
 Pint is the primary formatter. Tune PHPCS and PHP-CS-Fixer around Pint output.
+PHPMD 3 runs through `composer run lint:phpmd`, which uses the `analyze`
+subcommand with `phpmd.xml` and reports no positional-argument deprecation.
 
 `composer run check` is the local normal gate: `lint:all` plus the unit and
 integration suites. `composer run ci` is the coverage gate: `lint:all` plus
@@ -26,6 +28,10 @@ The format sanity check is wired into `composer run lint:all`:
 ```bash
 composer run format:sanity
 ```
+
+When changing `.github/workflows/`, pin Actions to full release commit SHAs,
+note the release tag next to each pin, run `actionlint`, and confirm the PR
+workflow checks pass.
 
 MongoDB persistence tests require a running MongoDB server:
 

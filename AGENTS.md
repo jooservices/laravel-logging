@@ -5,7 +5,7 @@ for identity, GitHub account, branch model, commit/PR language, runtime policy,
 and the general quality gate.
 
 - PHP `^8.5`, Laravel package: `laravel/framework` `^12|^13`, MongoDB via `mongodb/laravel-mongodb` `^5.7`
-- Runtime deps: `jooservices/dto` `^3`, `jooservices/laravel-repository` `^4`
+- Runtime deps: `jooservices/dto` `^3 || ^4`, `jooservices/laravel-repository` `^4`; DTO v4 requires `mbstring`, enabled in Docker and release CI
 - Namespace **must** be `JOOservices\LaravelLogging\` (uppercase `OO`)
 - Store structured activity/audit/security/domain/system records only. No dashboards, analytics product, or observability platform replacement
 - Use `jooservices/dto` as the standard for tooling, docs, and AI guidance; use `jooservices/laravel-repository` as the source of truth for repository construction and persistence
@@ -49,8 +49,10 @@ and the general quality gate.
 
 - Pint uses the `per` preset (PER-CS 3.0) as the master formatter. Tune PHPCS/php-cs-fixer around Pint, not the reverse.
 - PHPStan runs at level `max` with Larastan and strict-rules (`phpstan.neon.dist` + baseline for legacy findings).
+- PHPMD 3 uses the `analyze` command through `composer lint:phpmd`; keep its CLI syntax current when upgrading.
 - `composer format:sanity` checks for suspiciously collapsed source, config, docs, workflow, and AI guidance files.
 - `composer check` is the local normal gate (lint plus unit and integration suites); `composer ci` is the coverage gate.
 - CI required checks and the 90% coverage floor are documented in [`WORKFLOWS.md`](WORKFLOWS.md).
 - CaptainHook is required (`composer run post-install-cmd`); never `--no-verify`.
 - When code, config, tooling, workflow, or architecture changes, update `docs/`, `AGENTS.md`, and `.github/skills` in the same change.
+- For GitHub Actions updates, pin the latest official release to its full commit SHA, record the release tag, run `actionlint`, and verify the PR checks.

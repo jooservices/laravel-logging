@@ -15,7 +15,7 @@
   every write path (including `recordMany` and queued `dispatch()`). Adapter
   `toData()` stays raw.
 - `ActivityLogRepository` is internal and not a supported public extension point in v1.
-- Requires `jooservices/dto` ^3 and `jooservices/laravel-repository` ^4; Laravel
+- Supports `jooservices/dto` ^3 or ^4 and requires `jooservices/laravel-repository` ^4; DTO v4 needs PHP `mbstring`; Laravel
   `^12|^13` is supported.
 - CI enforces ≥90% line coverage via `scripts/check-coverage.php` on the Laravel
   12 clover report (`composer run ci` / Coverage upload).
@@ -35,6 +35,9 @@
 
 ### Unreleased
 
+- Updated development tooling to PHPMD 3, Larastan 3.16, PHPStan 2.4, and
+  Testbench 11.4; refreshed MongoDB Laravel and Laravel Repository dependencies
+  within their existing major-version constraints, and pinned CodeQL 4.39.7.
 - Hardened model-audit defaults and store-level sanitization/limiting.
 - Mongo `$group` aggregations; prune `deleteMany` by uuid; `{type, occurred_at}` index.
 - Fixed TTL vs ascending `occurred_at` index conflict; request-scoped IDs;

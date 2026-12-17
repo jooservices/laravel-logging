@@ -4,6 +4,10 @@ This document describes the workflows in `.github/workflows/`. Jobs run on
 GitHub-hosted `ubuntu-latest` runners with PHP 8.5 (`shivammathur/setup-php`)
 and a MongoDB 8 service where integration tests need a real database.
 
+Actions are pinned to full commit SHAs of official releases, with release tags
+recorded beside the pins. Run `actionlint` and verify PR checks when updating
+these pins.
+
 ## Workflows
 
 | Workflow | File | Trigger | Role |
@@ -15,7 +19,7 @@ and a MongoDB 8 service where integration tests need a real database.
 | CodeQL | `codeql.yml` | Push/PR/schedule | Analyze GitHub Actions |
 | Workflow audit | `workflow-audit.yml` | `.github/**` changes | actionlint + zizmor |
 | PR labeler | `pr-labeler.yml` | PR | Path labels |
-| Scorecard | `scorecard.yml` | Schedule / push `master` | OpenSSF Scorecard |
+| Scorecard | `scorecard.yml` | Push to `develop`; scheduled; manual | OpenSSF Scorecard |
 | Link check | `link-check.yml` | Schedule / manual | Markdown links |
 | Stale | `stale.yml` | Daily | Inactive issues/PRs |
 | Release | `release.yml` | Tag `v*.*.*` | Changelog + GitHub Release + Packagist |
