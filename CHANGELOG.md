@@ -4,6 +4,10 @@ All notable changes to `jooservices/laravel-logging` will be documented in this 
 
 ## [Unreleased]
 
+### Security
+
+- Update the development lockfile to clear 6 Composer security advisories in `egulias/email-validator`, `league/commonmark`, `nesbot/carbon`. Package constraints are unchanged.
+
 ## [v4.1.0] - 2026-12-17
 
 ### Changed
